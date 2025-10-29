@@ -41,16 +41,20 @@
         font-family: 'Dancing Script', cursive;
         font-size: clamp(1.2rem, 5vw, 2.2rem);
         font-weight: 700;
-        text-shadow: 0 0 10px rgba(255, 20, 147, 0.7),
-                     0 0 20px rgba(255, 20, 147, 0.5);
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.7),
+                     0 0 20px rgba(255, 255, 255, 0.5);
         user-select: none;
     }
 </style>
 <body>
     <canvas id="three-canvas"></canvas>
     <div class="instruction-text">
-        Dale click a las bolitas para escuchar una canción.
+        Dale click a las bolitas para escuchar una canción
+       <br>
+        Haz click de nuevo en la misma bolita para pausar/reanudar.
+       
     </div>
+    
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
